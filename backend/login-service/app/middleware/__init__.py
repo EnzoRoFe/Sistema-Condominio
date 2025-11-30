@@ -1,0 +1,13 @@
+"""Middleware da aplicação."""
+from app.middleware.auth_middleware import get_current_user, get_current_active_user
+
+__all__ = [
+    "get_current_user",
+    "get_current_active_user",
+]
+
+
+
+
+
+
